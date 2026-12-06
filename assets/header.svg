@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Nico Chr, développeur TypeScript, React et Next.js"><style>
+.bg{fill:#ffffff}.ink{fill:#0d1117}.mute{fill:#57606a}.acc{fill:#1f5fd1}.line{stroke:#0d1117}.soft{fill:#f3f4f6}.inv{fill:#ffffff}
+@media (prefers-color-scheme:dark){.bg{fill:#0d1117}.ink{fill:#f0f3f6}.mute{fill:#9198a1}.acc{fill:#7aa7ff}.line{stroke:#f0f3f6}.soft{fill:#161b22}.inv{fill:#0d1117}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+</style>
+<rect x="1" y="1" width="878" height="238" class="bg line" fill-opacity="1" stroke-width="2"/>
+<text x="40" y="58" class="m acc" font-size="14" font-weight="600">~/nico-chr</text>
+<text x="38" y="138" class="ink" font-size="76" font-weight="800" letter-spacing="-3">NICO CHR</text>
+<text x="40" y="180" class="mute" font-size="19">Développeur TypeScript · React · Next.js</text>
+<line x1="640" y1="1" x2="640" y2="239" class="line" stroke-width="2"/>
+<rect x="664" y="32" width="36" height="36" class="ink"/><rect x="664" y="76" width="36" height="36" class="ink"/><rect x="664" y="120" width="36" height="36" class="soft"/><rect x="664" y="164" width="36" height="36" class="ink"/><rect x="708" y="32" width="36" height="36" class="ink"/><rect x="708" y="76" width="36" height="36" class="soft"/><rect x="708" y="120" width="36" height="36" class="acc"/><rect x="708" y="164" width="36" height="36" class="soft"/><rect x="752" y="32" width="36" height="36" class="soft"/><rect x="752" y="76" width="36" height="36" class="ink"/><rect x="752" y="120" width="36" height="36" class="ink"/><rect x="752" y="164" width="36" height="36" class="ink"/><rect x="796" y="32" width="36" height="36" class="acc"/><rect x="796" y="76" width="36" height="36" class="ink"/><rect x="796" y="120" width="36" height="36" class="soft"/><rect x="796" y="164" width="36" height="36" class="ink"/>
+<rect x="2" y="206" width="638" height="32" class="soft"/>
+<line x1="1" y1="206" x2="640" y2="206" class="line" stroke-width="2"/>
+<text x="40" y="227" class="m mute" font-size="13">composants · apps Next.js · outils IA</text>
+</svg>

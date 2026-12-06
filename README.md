@@ -1,50 +1,21 @@
-<h1 align="center">Nicolas Chomier</h1>
+<img src="./assets/header.svg" alt="Nico Chr — Développeur TypeScript · React · Next.js" width="100%">
 
-<p align="center">
-  Développeur TypeScript · React · Next.js<br>
-  Je construis des bibliothèques de composants, des apps Next.js et des outils autour de l'IA.
-</p>
+<a href="https://nicolas-chomier.github.io"><img src="./assets/card-home.svg" alt="01 · Site perso — nicolas-chomier.github.io" width="100%"></a>
 
-<p align="center">
-  <a href="https://nicolas-chomier.github.io"><b>Site</b></a> ·
-  <a href="https://nicolas-chomier.github.io/feeds/"><b>Veille tech</b></a> ·
-  <a href="https://nicolas-chomier.github.io/claude-code/"><b>Fiche Claude Code</b></a>
-</p>
+<a href="https://nicolas-chomier.github.io/claude-code/"><img src="./assets/card-claude.svg" alt="02 · Configurer Claude Code" width="49%"></a>&nbsp;<a href="https://nicolas-chomier.github.io/feeds/"><img src="./assets/card-feeds.svg" alt="03 · Veille tech" width="49%"></a>
 
 <br>
 
-### Stack
+### `▌` Stack
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111418?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-111418?style=flat-square&logo=react&logoColor=white">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111418?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111418?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-111418?style=flat-square&logo=css&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-111418?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-111418?style=flat-square&logo=python&logoColor=white">
-  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-111418?style=flat-square&logo=claude&logoColor=white">
-</p>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=white"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS-0d1117?style=for-the-badge&logo=css&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white"> <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-1f5fd1?style=for-the-badge&logo=claude&logoColor=white">
 
-### Projets
+### `▌` Projets
 
-| Projet | Description |
-| --- | --- |
-| [**quark**](https://github.com/Nicolas-Chomier/quark) | Ma bibliothèque de composants React |
-| [**AI_RAG**](https://github.com/Nicolas-Chomier/AI_RAG) | RAG (génération augmentée par recherche) avec Next.js |
-| [**next-core**](https://github.com/Nicolas-Chomier/next-core) | Socle applicatif Next.js |
-| [**next_Boilerplate**](https://github.com/Nicolas-Chomier/next_Boilerplate) | Mon boilerplate Next.js 16 |
-| [**next_docker**](https://github.com/Nicolas-Chomier/next_docker) | Next.js conteneurisé avec Docker |
-
-### Activité
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicolas-Chomier&theme=github_dark">
-    <img height="170" alt="Statistiques GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicolas-Chomier&theme=default">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nicolas-Chomier&theme=github_dark">
-    <img height="170" alt="Langages les plus utilisés" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nicolas-Chomier&theme=default">
-  </picture>
-</p>
+| # | Projet | Description |
+| :-- | :-- | :-- |
+| `01` | [**quark**](https://github.com/Nicolas-Chomier/quark) | Bibliothèque de composants React |
+| `02` | [**AI_RAG**](https://github.com/Nicolas-Chomier/AI_RAG) | RAG avec Next.js |
+| `03` | [**next-core**](https://github.com/Nicolas-Chomier/next-core) | Socle applicatif Next.js |
+| `04` | [**next_Boilerplate**](https://github.com/Nicolas-Chomier/next_Boilerplate) | Boilerplate Next.js 16 |
+| `05` | [**next_docker**](https://github.com/Nicolas-Chomier/next_docker) | Next.js avec Docker |
