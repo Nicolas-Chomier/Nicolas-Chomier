@@ -40,11 +40,11 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nicolas-Chomier&show_icons=true&hide_border=true&hide_title=true&bg_color=0d1117&text_color=e8eaed&icon_color=7aa7ff&title_color=e8eaed">
-    <img height="150" alt="Statistiques GitHub" src="https://github-readme-stats.vercel.app/api?username=Nicolas-Chomier&show_icons=true&hide_border=true&hide_title=true&icon_color=1f5fd1">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicolas-Chomier&theme=github_dark">
+    <img height="170" alt="Statistiques GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nicolas-Chomier&theme=default">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicolas-Chomier&layout=compact&hide_border=true&bg_color=0d1117&text_color=e8eaed&title_color=e8eaed">
-    <img height="150" alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nicolas-Chomier&layout=compact&hide_border=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nicolas-Chomier&theme=github_dark">
+    <img height="170" alt="Langages les plus utilisés" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nicolas-Chomier&theme=default">
   </picture>
 </p>
